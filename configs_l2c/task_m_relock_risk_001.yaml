@@ -1,0 +1,46 @@
+scenario_set_id: task_m_relock_risk_001
+output_root: /data/cgz/tracking_sdg/datasets/task_m_relock_risk_001
+work_root: /data/cgz/tracking_sdg/tmp/task_m_relock_risk_001
+
+render:
+  width: 640
+  height: 360
+  fps: 30
+  simulation_length: 420
+  seed: 123456
+
+follow_camera:
+  enabled: true
+  mode: target-joint
+  target_joint: Pelvis
+  follow_distance: 1.8
+  camera_height: 0.45
+  look_at_height: 1.2
+  follow_frame_lag: 90
+  follow_lag_ramp_frames: 120
+  stationary_lock_frames: 45
+  stationary_movement_epsilon: 0.01
+  max_forward_turn_degrees_per_frame: 1.5
+
+episodes:
+  - episode_id: relock_risk_001
+    scenario_type: relock_risk
+    route_template: two_person_cross
+    target_character_name: Character
+    target_waypoints:
+      - [0.0, 0.0, 0.0]
+      - [3.5, 0.0, 0.0]
+      - [3.5, 2.0, 0.0]
+      - [5.0, 2.0, 0.0]
+    distractors:
+      - character_name: Character_01
+        waypoints:
+          - [-0.25, 0.50, 0.0]
+          - [3.25, 0.50, 0.0]
+          - [3.25, 1.8, 0.0]
+          - [4.8, 1.8, 0.0]
+    intended_events:
+      - type: identity_interference
+        approx_frame_range: [40, 180]
+      - type: out_of_view
+        approx_frame_range: [180, 300]

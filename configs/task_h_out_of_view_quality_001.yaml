@@ -1,0 +1,44 @@
+scenario_set_id: task_h_out_of_view_quality_001
+output_root: /data/cgz/tracking_sdg/datasets/task_h_out_of_view_quality_001
+work_root: /data/cgz/tracking_sdg/tmp/task_h_out_of_view_quality_001
+
+render:
+  width: 640
+  height: 360
+  fps: 30
+  simulation_length: 720
+  seed: 123456
+
+follow_camera:
+  enabled: true
+  mode: target-joint
+  target_joint: Pelvis
+  follow_distance: 1.6
+  camera_height: 0.45
+  look_at_height: 1.2
+  follow_frame_lag: 120
+  follow_lag_ramp_frames: 180
+  stationary_lock_frames: 60
+  stationary_movement_epsilon: 0.01
+
+episodes:
+  - episode_id: out_of_view_quality_001
+    scenario_type: out_of_view_quality
+    route_template: occlusion_turn_probe
+    target_character_name: Character_01
+    target_waypoints:
+      - [0.0, 0.0, 0.0]
+      - [1.2, 0.0, 0.0]
+      - [2.3, 0.15, 0.0]
+      - [3.2, 0.55, 0.0]
+      - [3.8, 1.15, 0.0]
+      - [4.0, 1.9, 0.0]
+      - [3.7, 2.55, 0.0]
+      - [3.0, 3.0, 0.0]
+      - [2.0, 3.15, 0.0]
+      - [1.1, 2.9, 0.0]
+      - [0.5, 2.35, 0.0]
+      - [0.2, 1.6, 0.0]
+    intended_events:
+      - type: out_of_view
+        approx_frame_range: [262, 341]

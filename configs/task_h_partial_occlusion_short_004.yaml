@@ -1,0 +1,36 @@
+scenario_set_id: task_h_partial_occlusion_short_004
+output_root: /data/cgz/tracking_sdg/datasets/task_h_partial_occlusion_short_004
+work_root: /data/cgz/tracking_sdg/tmp/task_h_partial_occlusion_short_004
+
+render:
+  width: 640
+  height: 360
+  fps: 30
+  simulation_length: 150
+  seed: 123456
+
+follow_camera:
+  enabled: true
+  mode: target-joint
+  target_joint: Pelvis
+  follow_distance: 1.6
+  camera_height: 0.45
+  look_at_height: 1.2
+  follow_frame_lag: 0
+
+episodes:
+  - episode_id: partial_occlusion_short_004
+    scenario_type: partial_occlusion_short
+    route_template: straight
+    target_character_name: Character_01
+    target_waypoints:
+      - [0.0, 0.0, 0.0]
+      - [3.0, 0.0, 0.0]
+    occluders:
+      - name: knee_panel_001
+        position: [1.5, -0.35, 0.25]
+        scale: [0.08, 1.0, 0.35]
+        color: [0.08, 0.08, 0.08]
+    intended_events:
+      - type: partial_occlusion
+        approx_frame_range: [108, 149]

@@ -1,0 +1,324 @@
+{
+  "baseline_count": 6,
+  "baselines": [
+    {
+      "id": "task_h_out_of_view_quality_001",
+      "task": "H",
+      "status": "accepted",
+      "manual_review": "accepted",
+      "scenario_type": "out_of_view_quality",
+      "events": [
+        {
+          "type": "out_of_view",
+          "frame_range": [
+            262,
+            341
+          ]
+        }
+      ],
+      "first_reappearing_frame": null,
+      "notes": "accepted long out-of-view quality baseline with stabilized follow camera",
+      "paths": {
+        "episode_dir": "datasets/task_h_out_of_view_quality_001/episodes/out_of_view_quality_001",
+        "preview_path": "datasets/task_h_out_of_view_quality_001/episodes/out_of_view_quality_001/preview/overlay.mp4",
+        "config_path": "configs/task_h_out_of_view_quality_001.yaml",
+        "episode_exists": true,
+        "preview_exists": true
+      },
+      "qa": {
+        "episode_dir": "/data/cgz/tracking_sdg/datasets/task_h_out_of_view_quality_001/episodes/out_of_view_quality_001",
+        "frame_count": 720,
+        "target_visible_ratio": 0.8888888888888888,
+        "target_initial_visible": true,
+        "num_distractors_visible": 0,
+        "num_hard_negatives_visible": 0,
+        "bbox_valid_ratio": 1.0,
+        "min_target_hard_negative_distance_px": null,
+        "event_success_flag": true,
+        "failures": [],
+        "metadata_frame_count": 720,
+        "empty_frame_ratio": 0.1111111111111111,
+        "yolo_valid_ratio": 1.0,
+        "file_counts": {
+          "rgb": 720,
+          "labels": 720,
+          "camera_params": 720
+        },
+        "target_lost_frame_count": 80,
+        "target_reappeared_after_loss": true,
+        "intended_lost_event_success": true,
+        "intended_partial_occlusion_success": null,
+        "partial_occlusion_area_ratio": null,
+        "intended_identity_interference_success": null,
+        "min_identity_confuser_distance_px": null
+      }
+    },
+    {
+      "id": "task_k_static_obstacle_long_003",
+      "task": "K",
+      "status": "accepted",
+      "manual_review": "accepted",
+      "scenario_type": "static_obstacle_long",
+      "events": [
+        {
+          "type": "static_occlusion",
+          "frame_range": [
+            109,
+            168
+          ]
+        }
+      ],
+      "first_reappearing_frame": null,
+      "notes": "accepted physical static-obstacle baseline after safer clearance tuning",
+      "paths": {
+        "episode_dir": "datasets/task_k_static_obstacle_long_003/episodes/static_obstacle_long_003",
+        "preview_path": "datasets/task_k_static_obstacle_long_003/episodes/static_obstacle_long_003/preview/overlay.mp4",
+        "config_path": "configs/task_k_static_obstacle_long_003.yaml",
+        "episode_exists": true,
+        "preview_exists": true
+      },
+      "qa": {
+        "episode_dir": "/data/cgz/tracking_sdg/datasets/task_k_static_obstacle_long_003/episodes/static_obstacle_long_003",
+        "frame_count": 420,
+        "target_visible_ratio": 0.8571428571428571,
+        "target_initial_visible": true,
+        "num_distractors_visible": 0,
+        "num_hard_negatives_visible": 0,
+        "bbox_valid_ratio": 1.0,
+        "min_target_hard_negative_distance_px": null,
+        "event_success_flag": true,
+        "failures": [],
+        "metadata_frame_count": 420,
+        "empty_frame_ratio": 0.14285714285714285,
+        "yolo_valid_ratio": 1.0,
+        "file_counts": {
+          "rgb": 420,
+          "labels": 420,
+          "camera_params": 420
+        },
+        "target_lost_frame_count": 60,
+        "target_reappeared_after_loss": true,
+        "intended_lost_event_success": true,
+        "intended_partial_occlusion_success": null,
+        "partial_occlusion_area_ratio": null,
+        "intended_identity_interference_success": null,
+        "min_identity_confuser_distance_px": null
+      }
+    },
+    {
+      "id": "task_l1_dynamic_cross_002",
+      "task": "L1",
+      "status": "accepted",
+      "manual_review": "accepted",
+      "scenario_type": "dynamic_cross_occlusion",
+      "events": [
+        {
+          "type": "person_partial_occlusion",
+          "frame_range": [
+            150,
+            163
+          ]
+        }
+      ],
+      "first_reappearing_frame": null,
+      "notes": "accepted perpendicular dynamic person-to-person partial occlusion baseline",
+      "paths": {
+        "episode_dir": "datasets/task_l1_dynamic_cross_002/episodes/dynamic_cross_002",
+        "preview_path": "datasets/task_l1_dynamic_cross_002/episodes/dynamic_cross_002/preview/overlay.mp4",
+        "config_path": "configs/task_l1_dynamic_cross_002.yaml",
+        "episode_exists": true,
+        "preview_exists": true
+      },
+      "qa": {
+        "episode_dir": "/data/cgz/tracking_sdg/datasets/task_l1_dynamic_cross_002/episodes/dynamic_cross_002",
+        "frame_count": 360,
+        "target_visible_ratio": 1.0,
+        "target_initial_visible": true,
+        "num_distractors_visible": 1,
+        "num_hard_negatives_visible": 0,
+        "bbox_valid_ratio": 1.0,
+        "min_target_hard_negative_distance_px": null,
+        "event_success_flag": true,
+        "failures": [],
+        "metadata_frame_count": 360,
+        "empty_frame_ratio": 0.0,
+        "yolo_valid_ratio": 1.0,
+        "file_counts": {
+          "rgb": 360,
+          "labels": 360,
+          "camera_params": 360
+        },
+        "target_lost_frame_count": 0,
+        "target_reappeared_after_loss": false,
+        "intended_lost_event_success": null,
+        "intended_partial_occlusion_success": true,
+        "partial_occlusion_area_ratio": 0.7360981464195226,
+        "intended_identity_interference_success": null,
+        "min_identity_confuser_distance_px": null
+      }
+    },
+    {
+      "id": "task_l2_parallel_occlusion_005",
+      "task": "L2-B",
+      "status": "accepted",
+      "manual_review": "accepted",
+      "scenario_type": "parallel_dynamic_occlusion",
+      "events": [
+        {
+          "type": "person_partial_occlusion",
+          "frame_range": [
+            185,
+            191
+          ]
+        }
+      ],
+      "first_reappearing_frame": null,
+      "notes": "accepted same-direction parallel dynamic person occlusion baseline",
+      "paths": {
+        "episode_dir": "datasets/task_l2_parallel_occlusion_005/episodes/parallel_occlusion_005",
+        "preview_path": "datasets/task_l2_parallel_occlusion_005/episodes/parallel_occlusion_005/preview/overlay.mp4",
+        "config_path": "configs/task_l2_parallel_occlusion_005.yaml",
+        "episode_exists": true,
+        "preview_exists": true
+      },
+      "qa": {
+        "episode_dir": "/data/cgz/tracking_sdg/datasets/task_l2_parallel_occlusion_005/episodes/parallel_occlusion_005",
+        "frame_count": 360,
+        "target_visible_ratio": 1.0,
+        "target_initial_visible": true,
+        "num_distractors_visible": 1,
+        "num_hard_negatives_visible": 0,
+        "bbox_valid_ratio": 1.0,
+        "min_target_hard_negative_distance_px": null,
+        "event_success_flag": true,
+        "failures": [],
+        "metadata_frame_count": 360,
+        "empty_frame_ratio": 0.0,
+        "yolo_valid_ratio": 1.0,
+        "file_counts": {
+          "rgb": 360,
+          "labels": 360,
+          "camera_params": 360
+        },
+        "target_lost_frame_count": 0,
+        "target_reappeared_after_loss": false,
+        "intended_lost_event_success": null,
+        "intended_partial_occlusion_success": true,
+        "partial_occlusion_area_ratio": 0.739938197166114,
+        "intended_identity_interference_success": null,
+        "min_identity_confuser_distance_px": null
+      }
+    },
+    {
+      "id": "task_l2_identity_interference_003",
+      "task": "L2-C",
+      "status": "accepted",
+      "manual_review": "accepted",
+      "scenario_type": "identity_interference",
+      "events": [
+        {
+          "type": "identity_interference",
+          "frame_range": [
+            137,
+            220
+          ]
+        }
+      ],
+      "first_reappearing_frame": null,
+      "notes": "accepted side-by-side identity-confuser baseline without occlusion labeling",
+      "paths": {
+        "episode_dir": "datasets/task_l2_identity_interference_003/episodes/identity_interference_003",
+        "preview_path": "datasets/task_l2_identity_interference_003/episodes/identity_interference_003/preview/overlay.mp4",
+        "config_path": "configs_l2c/task_l2_identity_interference_003.yaml",
+        "episode_exists": true,
+        "preview_exists": true
+      },
+      "qa": {
+        "episode_dir": "/data/cgz/tracking_sdg/datasets/task_l2_identity_interference_003/episodes/identity_interference_003",
+        "frame_count": 300,
+        "target_visible_ratio": 1.0,
+        "target_initial_visible": true,
+        "num_distractors_visible": 1,
+        "num_hard_negatives_visible": 0,
+        "bbox_valid_ratio": 1.0,
+        "min_target_hard_negative_distance_px": null,
+        "event_success_flag": true,
+        "failures": [],
+        "metadata_frame_count": 300,
+        "empty_frame_ratio": 0.0,
+        "yolo_valid_ratio": 1.0,
+        "file_counts": {
+          "rgb": 300,
+          "labels": 300,
+          "camera_params": 300
+        },
+        "target_lost_frame_count": 0,
+        "target_reappeared_after_loss": false,
+        "intended_lost_event_success": null,
+        "intended_partial_occlusion_success": null,
+        "partial_occlusion_area_ratio": null,
+        "intended_identity_interference_success": true,
+        "min_identity_confuser_distance_px": 98.7484177088423
+      }
+    },
+    {
+      "id": "task_m_relock_risk_003",
+      "task": "M",
+      "status": "accepted",
+      "manual_review": "accepted",
+      "scenario_type": "relock_risk",
+      "events": [
+        {
+          "type": "identity_interference",
+          "frame_range": [
+            40,
+            160
+          ]
+        },
+        {
+          "type": "out_of_view",
+          "frame_range": [
+            207,
+            295
+          ]
+        }
+      ],
+      "first_reappearing_frame": 296,
+      "notes": "first accepted combined identity-interference plus out-of-view re-lock-risk baseline",
+      "paths": {
+        "episode_dir": "datasets/task_m_relock_risk_003/episodes/relock_risk_003",
+        "preview_path": "datasets/task_m_relock_risk_003/episodes/relock_risk_003/preview/overlay.mp4",
+        "config_path": "configs_l2c/task_m_relock_risk_003.yaml",
+        "episode_exists": true,
+        "preview_exists": true
+      },
+      "qa": {
+        "episode_dir": "/data/cgz/tracking_sdg/datasets/task_m_relock_risk_003/episodes/relock_risk_003",
+        "frame_count": 480,
+        "target_visible_ratio": 0.8145833333333333,
+        "target_initial_visible": true,
+        "num_distractors_visible": 1,
+        "num_hard_negatives_visible": 0,
+        "bbox_valid_ratio": 0.9984126984126984,
+        "min_target_hard_negative_distance_px": null,
+        "event_success_flag": true,
+        "failures": [],
+        "metadata_frame_count": 480,
+        "empty_frame_ratio": 0.12083333333333333,
+        "yolo_valid_ratio": 1.0,
+        "file_counts": {
+          "rgb": 480,
+          "labels": 480,
+          "camera_params": 480
+        },
+        "target_lost_frame_count": 89,
+        "target_reappeared_after_loss": true,
+        "intended_lost_event_success": true,
+        "intended_partial_occlusion_success": null,
+        "partial_occlusion_area_ratio": null,
+        "intended_identity_interference_success": true,
+        "min_identity_confuser_distance_px": 29.129023327259016
+      }
+    }
+  ]
+}

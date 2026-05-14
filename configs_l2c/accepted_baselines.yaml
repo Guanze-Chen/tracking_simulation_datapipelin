@@ -1,0 +1,116 @@
+baselines:
+  - id: task_h_out_of_view_quality_001
+    task: H
+    status: accepted
+    manual_review: accepted
+    scenario_type: out_of_view_quality
+    episode_dir: datasets/task_h_out_of_view_quality_001/episodes/out_of_view_quality_001
+    preview_path: datasets/task_h_out_of_view_quality_001/episodes/out_of_view_quality_001/preview/overlay.mp4
+    config_path: configs/task_h_out_of_view_quality_001.yaml
+    events:
+      - type: out_of_view
+        frame_range: [262, 341]
+    expected_qa:
+      event_success_flag: true
+      frame_count: 720
+      target_lost_frame_count: 80
+      target_reappeared_after_loss: true
+      intended_lost_event_success: true
+    notes: accepted long out-of-view quality baseline with stabilized follow camera
+
+  - id: task_k_static_obstacle_long_003
+    task: K
+    status: accepted
+    manual_review: accepted
+    scenario_type: static_obstacle_long
+    episode_dir: datasets/task_k_static_obstacle_long_003/episodes/static_obstacle_long_003
+    preview_path: datasets/task_k_static_obstacle_long_003/episodes/static_obstacle_long_003/preview/overlay.mp4
+    config_path: configs/task_k_static_obstacle_long_003.yaml
+    events:
+      - type: static_occlusion
+        frame_range: [109, 168]
+    expected_qa:
+      event_success_flag: true
+      frame_count: 420
+      target_lost_frame_count: 60
+      target_reappeared_after_loss: true
+      intended_lost_event_success: true
+    notes: accepted physical static-obstacle baseline after safer clearance tuning
+
+  - id: task_l1_dynamic_cross_002
+    task: L1
+    status: accepted
+    manual_review: accepted
+    scenario_type: dynamic_cross_occlusion
+    episode_dir: datasets/task_l1_dynamic_cross_002/episodes/dynamic_cross_002
+    preview_path: datasets/task_l1_dynamic_cross_002/episodes/dynamic_cross_002/preview/overlay.mp4
+    config_path: configs/task_l1_dynamic_cross_002.yaml
+    events:
+      - type: person_partial_occlusion
+        frame_range: [150, 163]
+    expected_qa:
+      event_success_flag: true
+      frame_count: 360
+      intended_partial_occlusion_success: true
+      partial_occlusion_area_ratio: 0.7360981464195226
+    notes: accepted perpendicular dynamic person-to-person partial occlusion baseline
+
+  - id: task_l2_parallel_occlusion_005
+    task: L2-B
+    status: accepted
+    manual_review: accepted
+    scenario_type: parallel_dynamic_occlusion
+    episode_dir: datasets/task_l2_parallel_occlusion_005/episodes/parallel_occlusion_005
+    preview_path: datasets/task_l2_parallel_occlusion_005/episodes/parallel_occlusion_005/preview/overlay.mp4
+    config_path: configs/task_l2_parallel_occlusion_005.yaml
+    events:
+      - type: person_partial_occlusion
+        frame_range: [185, 191]
+    expected_qa:
+      event_success_flag: true
+      frame_count: 360
+      intended_partial_occlusion_success: true
+      partial_occlusion_area_ratio: 0.739938197166114
+    notes: accepted same-direction parallel dynamic person occlusion baseline
+
+  - id: task_l2_identity_interference_003
+    task: L2-C
+    status: accepted
+    manual_review: accepted
+    scenario_type: identity_interference
+    episode_dir: datasets/task_l2_identity_interference_003/episodes/identity_interference_003
+    preview_path: datasets/task_l2_identity_interference_003/episodes/identity_interference_003/preview/overlay.mp4
+    config_path: configs_l2c/task_l2_identity_interference_003.yaml
+    events:
+      - type: identity_interference
+        frame_range: [137, 220]
+    expected_qa:
+      event_success_flag: true
+      frame_count: 300
+      intended_identity_interference_success: true
+      min_identity_confuser_distance_px: 98.7484177088423
+    notes: accepted side-by-side identity-confuser baseline without occlusion labeling
+
+  - id: task_m_relock_risk_003
+    task: M
+    status: accepted
+    manual_review: accepted
+    scenario_type: relock_risk
+    episode_dir: datasets/task_m_relock_risk_003/episodes/relock_risk_003
+    preview_path: datasets/task_m_relock_risk_003/episodes/relock_risk_003/preview/overlay.mp4
+    config_path: configs_l2c/task_m_relock_risk_003.yaml
+    events:
+      - type: identity_interference
+        frame_range: [40, 160]
+      - type: out_of_view
+        frame_range: [207, 295]
+    first_reappearing_frame: 296
+    expected_qa:
+      event_success_flag: true
+      frame_count: 480
+      target_lost_frame_count: 89
+      target_reappeared_after_loss: true
+      intended_identity_interference_success: true
+      intended_lost_event_success: true
+      min_identity_confuser_distance_px: 29.129023327259016
+    notes: first accepted combined identity-interference plus out-of-view re-lock-risk baseline

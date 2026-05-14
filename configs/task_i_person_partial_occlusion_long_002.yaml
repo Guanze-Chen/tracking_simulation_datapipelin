@@ -1,0 +1,39 @@
+scenario_set_id: task_i_person_partial_occlusion_long_002
+output_root: /data/cgz/tracking_sdg/datasets/task_i_person_partial_occlusion_long_002
+work_root: /data/cgz/tracking_sdg/tmp/task_i_person_partial_occlusion_long_002
+
+render:
+  width: 640
+  height: 360
+  fps: 30
+  simulation_length: 360
+  seed: 123456
+
+follow_camera:
+  enabled: true
+  mode: target-joint
+  target_joint: Pelvis
+  follow_distance: 1.6
+  camera_height: 0.45
+  look_at_height: 1.2
+  follow_frame_lag: 0
+  stationary_lock_frames: 30
+  stationary_movement_epsilon: 0.01
+  max_forward_turn_degrees_per_frame: 1.5
+
+episodes:
+  - episode_id: person_partial_occlusion_long_002
+    scenario_type: person_partial_occlusion_long
+    route_template: two_person_cross
+    target_character_name: Character
+    target_waypoints:
+      - [0.0, 0.0, 0.0]
+      - [8.0, 0.0, 0.0]
+    distractors:
+      - character_name: Character_01
+        waypoints:
+          - [3.25, -3.00, 0.0]
+          - [3.25, 1.40, 0.0]
+    intended_events:
+      - type: person_partial_occlusion
+        approx_frame_range: [150, 160]

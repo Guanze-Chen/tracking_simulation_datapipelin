@@ -1,0 +1,48 @@
+scenario_set_id: task_k_static_obstacle_long_003
+output_root: /data/cgz/tracking_sdg/datasets/task_k_static_obstacle_long_003
+work_root: /data/cgz/tracking_sdg/tmp/task_k_static_obstacle_long_003
+
+render:
+  width: 640
+  height: 360
+  fps: 30
+  simulation_length: 420
+  seed: 123459
+
+follow_camera:
+  enabled: true
+  mode: target-joint
+  target_joint: Pelvis
+  follow_distance: 1.6
+  camera_height: 0.45
+  look_at_height: 1.2
+  side_offset: -1.1
+  follow_frame_lag: 0
+  follow_lag_ramp_frames: 0
+  stationary_lock_frames: 45
+  stationary_movement_epsilon: 0.01
+  max_forward_turn_degrees_per_frame: 1.5
+
+episodes:
+  - episode_id: static_obstacle_long_003
+    scenario_type: static_obstacle_long
+    route_template: occlusion_turn_probe
+    target_character_name: Character
+    target_waypoints:
+      - [-2.0, 1.20, 0.0]
+      - [4.8, 1.20, 0.0]
+      - [4.8, 2.25, 0.0]
+      - [3.2, 2.85, 0.0]
+      - [1.8, 2.65, 0.0]
+    occluders:
+      - name: wall_column_001
+        position: [2.1, 0.45, 0.85]
+        scale: [0.75, 0.22, 1.2]
+        color: [0.06, 0.06, 0.06]
+        semantic_role: static_occluder
+        collision: true
+        blocks_navigation: true
+        footprint_margin: 0.20
+    intended_events:
+      - type: static_occlusion
+        approx_frame_range: [109, 168]
